@@ -1,0 +1,16 @@
+participant_id,target,familiarity_score
+P01,laptop_computer,1.0
+P01,restaurant,1.0
+P01,suit,1.6666666666666667
+P02,laptop_computer,4.0
+P02,restaurant,1.0
+P02,suit,2.3333333333333335
+P03,laptop_computer,4.0
+P03,restaurant,1.0
+P03,suit,1.3333333333333333
+P04,laptop_computer,1.0
+P04,restaurant,2.0
+P04,suit,1.3333333333333333
+P05,laptop_computer,2.0
+P05,restaurant,1.0
+P05,suit,1.3333333333333333

@@ -1,0 +1,40 @@
+{
+  "agreement_all": {
+    "quadratic_weighted_kappa": 0.6175394084799615,
+    "linear_weighted_kappa": 0.4874838062601864,
+    "exact_agreement": 0.46130952380952384,
+    "within_one_category": 0.7678571428571429,
+    "n": 336
+  },
+  "mean_spearman_by_target_dimension": 0.6517797718194104,
+  "revision_time_vs_delta_spearman": {
+    "rho": 0.7576183123752863,
+    "p": 0.01804078385259666,
+    "n": 9
+  },
+  "familiarity_vs_initial_quality_spearman": {
+    "rho": -0.10387483204403879,
+    "p": 0.7125728574345277,
+    "n": 15
+  },
+  "familiarity_vs_all_quality_spearman": {
+    "rho": 0.009996076690227597,
+    "p": 0.963025451827108,
+    "n": 24
+  },
+  "familiarity_vs_H_to_A_delta_spearman": {
+    "rho": 0.09618089480761699,
+    "p": 0.8055660901837709,
+    "n": 9
+  },
+  "n_criteria_vs_composite_spearman": {
+    "rho": 0.43934021473653967,
+    "p": 0.03171261287626938,
+    "n": 24
+  },
+  "n_criteria_vs_comprehensiveness_spearman": {
+    "rho": 0.5349288807043224,
+    "p": 0.007074649747699822,
+    "n": 24
+  }
+}

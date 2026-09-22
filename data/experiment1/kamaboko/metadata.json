@@ -1,0 +1,14 @@
+{
+  "archived_run": "20251217_180836_exp003",
+  "target": "kamaboko",
+  "generation_model": "gpt-4o-mini",
+  "temperature": 0.4,
+  "max_tokens_candidate_generation": 900,
+  "max_tokens_description_generation": 3000,
+  "requested_candidates": 100,
+  "retained_candidate_description_pairs": 78,
+  "embedding_model_reported_in_manuscript": "text-embedding-3-small",
+  "embedding_dimension_reported_in_manuscript": 1536,
+  "explicit_vector_normalization_reported_in_manuscript": false,
+  "note": "The generation run is identifiable from the manuscript counts. The final Experiment 1 clustering run is not uniquely identifiable and is not archived here."
+}

@@ -1,0 +1,34 @@
+target,normalized_reference_dimension,recovered,matched_generated_criterion,source_basis
+kamaboko,freshness,true,,Manuscript narrative
+kamaboko,hard-soft / softness,true,softness,Manuscript Table 3
+kamaboko,artificial-natural / naturalness,true,naturalness,Manuscript Table 3
+kamaboko,lightness,true,,Manuscript narrative
+kamaboko,aftertaste present-absent,true,good aftertaste,Manuscript Table 3
+kamaboko,fish flavor,true,,Manuscript narrative
+kamaboko,juicy-dry / juiciness,false,,Manuscript Table 3
+kamaboko,degree of browning,false,,Manuscript Table 3
+kamaboko,overall taste quality,false,,Manuscript narrative
+kamaboko,texture quality,false,,Manuscript narrative
+kamaboko,balance between filling and outer layer,false,,Manuscript narrative
+kamaboko,overall deliciousness,false,,Manuscript narrative
+wristwatch,luxuriousness,true,having a luxurious feel,Manuscript Table 3
+wristwatch,heaviness,true,,Manuscript narrative
+wristwatch,substantialness,true,,Manuscript narrative
+wristwatch,perceived quality,true,,Manuscript narrative
+wristwatch,easy to read / readability,true,easy to read,Manuscript Table 3
+wristwatch,simplicity,true,,Manuscript narrative
+wristwatch,toughness,true,robust,Manuscript Table 3
+wristwatch,durability,true,,Manuscript narrative
+wristwatch,elegance,true,,Manuscript narrative
+wristwatch,stylishness,true,,Manuscript narrative
+wristwatch,unusual / distinctiveness,true,distinctive,Manuscript Table 3
+wristwatch,rarity,true,,Manuscript narrative
+wristwatch,lightness,false,,Manuscript narrative
+wristwatch,thinness,false,,Manuscript Table 3
+wristwatch,suitability for children,false,,Manuscript narrative
+wristwatch,rapidity,false,,Manuscript narrative
+wristwatch,overall appeal,false,,Manuscript narrative
+wristwatch,smallness,false,,Manuscript Table 3
+wristwatch,delicateness,false,,Manuscript narrative
+wristwatch,interestingness,false,,Manuscript narrative
+
