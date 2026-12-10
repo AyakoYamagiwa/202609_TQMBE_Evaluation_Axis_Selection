@@ -12,3 +12,56 @@ regenerated/
 reproduced/
 
 CITATION.cff
+
+# macOS metadata
+.DS_Store
+._*
+
+# External SSD / macOS metadata
+.DS_Store
+._*
+
+# Windows metadata
+Thumbs.db
+Desktop.ini
+
+# Local VS Code settings
+.vscode/
+
+# SSD execution test
+ssd_test.py
+ssd_test_output/
+
+# Python environments
+.venv/
+venv/
+venv_mac/
+venv_win/
+
+# Credentials
+.env
+.env.*
+!.env.example
+secrets/
+credentials/
+
+# Generated models
+checkpoints/
+weights/
+*.keras
+*.h5
+*.pt
+*.pth
+*.ckpt
+
+# Experimental logs
+logs/
+runs/
+wandb/
+
+# Previous submodule reference
+.git_submodule_backup
+
+# SSD execution test
+ssd_test.py
+ssd_test_output/
